@@ -1,0 +1,17 @@
+﻿# iRacing Corner Callout Configuration
+
+voice:
+  # Microsoft Edge TTS voice
+  name: de-DE-KatjaNeural
+  # Speech rate adjustment (-50% to +50%)
+  rate: "+0%"
+  # Volume adjustment (-50% to +50%)
+  volume: "+0%"
+
+callout:
+  # Distance before corner to announce (in meters)
+  announce_distance: 100
+  # Minimum time between callouts (seconds) to prevent spam
+  cooldown: 3.0
+
+tracks_directory: tracks

@@ -1,0 +1,162 @@
+# Nürburgring Nordschleife Corner Data
+# Track length: approximately 20,832 meters (20.832 km)
+#
+# Position values are in meters from the start/finish line.
+# These are approximate positions for the corner entry points.
+
+track:
+  name: Nürburgring Nordschleife
+  length: 20832
+
+corners:
+  - number: 1
+    name: "Hatzenbach"
+    position: 600
+
+  - number: 2
+    name: "Hatzenbach 2"
+    position: 850
+
+  - number: 3
+    name: "Hatzenbach 3"
+    position: 1050
+
+  - number: 4
+    name: "Hocheichen"
+    position: 1400
+
+  - number: 5
+    name: "Quiddelbacher Höhe"
+    position: 1800
+
+  - number: 6
+    name: "Flugplatz"
+    position: 2200
+
+  - number: 7
+    name: "Schwedenkreuz"
+    position: 2900
+
+  - number: 8
+    name: "Aremberg"
+    position: 3400
+
+  - number: 9
+    name: "Fuchsröhre"
+    position: 3900
+
+  - number: 10
+    name: "Adenauer Forst"
+    position: 4600
+
+  - number: 11
+    name: "Metzgesfeld"
+    position: 5100
+
+  - number: 12
+    name: "Kallenhard"
+    position: 5500
+
+  - number: 13
+    name: "Wehrseifen"
+    position: 6100
+
+  - number: 14
+    name: "Ex-Mühle"
+    position: 6600
+
+  - number: 15
+    name: "Bergwerk"
+    position: 7000
+
+  - number: 16
+    name: "Kesselchen"
+    position: 7800
+
+  - number: 17
+    name: "Klostertal"
+    position: 8400
+
+  - number: 18
+    name: "Klostertal 2"
+    position: 8700
+
+  - number: 19
+    name: "Steilstrecke"
+    position: 9000
+
+  - number: 20
+    name: "Caracciola-Karussell"
+    position: 9600
+
+  - number: 21
+    name: "Hohe Acht"
+    position: 10300
+
+  - number: 22
+    name: "Hedwigshöhe"
+    position: 10700
+
+  - number: 23
+    name: "Wippermann"
+    position: 11100
+
+  - number: 24
+    name: "Eschbach"
+    position: 11500
+
+  - number: 25
+    name: "Brünnchen"
+    position: 12000
+
+  - number: 26
+    name: "Brünnchen 2"
+    position: 12300
+
+  - number: 27
+    name: "Eiskurve"
+    position: 12800
+
+  - number: 28
+    name: "Pflanzgarten"
+    position: 13300
+
+  - number: 29
+    name: "Pflanzgarten 2"
+    position: 13600
+
+  - number: 30
+    name: "Stefan Bellof S"
+    position: 14100
+
+  - number: 31
+    name: "Schwalbenschwanz"
+    position: 14500
+
+  - number: 32
+    name: "Kleines Karussell"
+    position: 15100
+
+  - number: 33
+    name: "Galgenkopf"
+    position: 15700
+
+  - number: 34
+    name: "Döttinger Höhe"
+    position: 16400
+
+  - number: 35
+    name: "Antoniusbuche"
+    position: 18200
+
+  - number: 36
+    name: "Tiergarten"
+    position: 19000
+
+  - number: 37
+    name: "Hohenrain"
+    position: 19600
+
+  - number: 38
+    name: "Hohenrain Schikane"
+    position: 20200
